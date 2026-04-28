@@ -1,0 +1,18 @@
+Building Project Prediction System - Test Summary
+=================================================
+Workbook: D_Building_2000_prediction_dataset.xlsx
+
+Last-10-row holdout check during build:
+- Risk accuracy: 1.000
+- Risk macro F1: 1.000
+- Actual cost MAE: 2,333,728.352
+- Actual cost MAPE: 3.382%
+- Actual duration MAE: 16.536 days
+- Cost overrun percentage MAE: 0.0369
+- Schedule overrun percentage MAE: 0.0233
+
+Interpretation:
+- Risk level prediction is very strong on this workbook.
+- Cost prediction error is about 3.38% on average in relative terms.
+- Duration prediction error is about 16.5 days on the last-10-row holdout.
+- These results are good for this dataset, but they are still tied to the quality and realism of the workbook used for training/testing.
